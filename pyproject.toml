@@ -1,7 +1,7 @@
 [project]
-name = "solar-power-production"
+name = "solar-power-predictor"
 version = "0.1.0"
-description = "Add your description here"
+description = "Predicting a solar plant's power output from weather data using linear regression on real plant data."
 readme = "README.md"
 authors = [
     { name = "Popa Bogdan-George", email = "bogdangpopa2006@gmail.com" }
@@ -13,10 +13,3 @@ dependencies = [
     "scikit-learn>=1.10.0",
     "streamlit>=1.68.0",
 ]
-
-[project.scripts]
-solar-power-production = "solar_power_production:main"
-
-[build-system]
-requires = ["uv_build>=0.13.10,<0.14.0"]
-build-backend = "uv_build"
