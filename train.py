@@ -1,7 +1,9 @@
+import joblib
 import pandas as pd
-from data import FEATURES, TARGET, load_data
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error
+
+from data import FEATURES, TARGET, load_data
 
 df = load_data()
 days = sorted(df["DATE"].unique())
@@ -33,6 +35,8 @@ prediction_visualisation = pd.DataFrame(
         "PRED": pred,
     }
 )
+
+joblib.dump(model, "model.joblib")
 
 print(prediction_visualisation)
 print(mae)
